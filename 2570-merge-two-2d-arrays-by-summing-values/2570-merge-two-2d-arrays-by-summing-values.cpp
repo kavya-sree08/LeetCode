@@ -7,7 +7,7 @@ public:
             if(m.find(nums1[i][0])!=m.end())
             {
               int v=m[nums1[i][0]];
-              m.erase(nums1[i][0]);
+              //m.erase(nums1[i][0]);
               m[nums1[i][0]]=(v+nums1[i][1]);
             }
             else{
@@ -19,7 +19,7 @@ public:
             if(m.find(nums2[i][0])!=m.end())
             {
               int v=m[nums2[i][0]];
-              m.erase(nums2[i][0]);
+             // m.erase(nums2[i][0]);
               m[nums2[i][0]]=(v+nums2[i][1]);
             }
             else{
