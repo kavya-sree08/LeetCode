@@ -12,18 +12,21 @@
 
 class Solution {
 public:
- void inorder(TreeNode*root,vector<int>&v)
- {
-    if(root==NULL)
-        return;
-        inorder(root->left,v);
-        v.push_back(root->val);
-        inorder(root->right,v);
- }
+
 
     vector<int> inorderTraversal(TreeNode* root) {
+        if(root==NULL)
+        return {};
+        vector<int>l=inorderTraversal(root->left);
+        int s=root->val;
+        vector<int>r=inorderTraversal(root->right);
         vector<int>v;
-        inorder(root,v);
+        for(int i=0;i<l.size();i++)
+        v.push_back(l[i]);
+        v.push_back(s);
+        for(int i=0;i<r.size();i++)
+        v.push_back(r[i]);
+
         return v;
     }
 };
